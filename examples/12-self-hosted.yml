@@ -1,0 +1,10 @@
+name: 12 Self-hosted runner
+
+on: workflow_dispatch
+
+jobs:
+  my-machine:
+    runs-on: self-hosted
+    steps:
+      - name: Which computer am I on?
+        run: hostname
