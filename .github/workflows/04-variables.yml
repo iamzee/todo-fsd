@@ -1,6 +1,6 @@
 # Objective of this workflow is to teach them there are pre-defined variables that exists
 
-name: 03 naming a step
+name: 04 variables
 
 on: workflow_dispatch
 

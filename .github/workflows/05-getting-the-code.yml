@@ -1,0 +1,22 @@
+# Objective of this workflow is to teach them there are pre-defined variables that exists
+
+name: 05 getting the code
+
+on: workflow_dispatch
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello
+        run: echo "Hello world"
+      - name: Whats is now?
+        run: date
+      - name: Say goodbye!!
+        run: echo "All done"
+      - name: Printing all variables
+        run: printenv
+      - name: Get the code
+        run: git clone "http://github.com/$GITHUB_REPOSITORY"
+      - name: Listing files
+        run: ls
