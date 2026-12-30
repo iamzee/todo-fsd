@@ -17,6 +17,6 @@ jobs:
       - name: Printing all variables
         run: printenv
       - name: Get the code
-        run: git clone "http://github.com/$GITHUB_REPOSITORY"
+        run: git clone "http://github.com/$GITHUB_REPOSITORY" .
       - name: Listing files
         run: ls
