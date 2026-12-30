@@ -1,0 +1,12 @@
+name: 02 many steps
+
+on: workflow_dispatch
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello world"
+      - run: date
+      - run: ls
+      - run: echo "All done"
