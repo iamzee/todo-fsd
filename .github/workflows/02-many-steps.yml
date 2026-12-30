@@ -1,3 +1,5 @@
+# Objective of this workflow is to teach that you can have multiple steps in a single job
+
 name: 02 many steps
 
 on: workflow_dispatch

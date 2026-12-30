@@ -1,3 +1,5 @@
+# The objective of this workflow if to teach student the "Hello world" of github workflows
+
 name: 01a hello world
 
 on: workflow_dispatch

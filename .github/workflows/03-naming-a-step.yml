@@ -1,3 +1,5 @@
+# Objective of this workflow is to teach that you can name your each step
+
 name: 03 naming a step
 
 on: workflow_dispatch
