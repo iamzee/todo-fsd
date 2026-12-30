@@ -1,0 +1,14 @@
+name: 03 naming a step
+
+on: workflow_dispatch
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello
+        run: echo "Hello world"
+      - name: Whats is now?
+        run: date
+      - name: Say goodbye!!
+        run: echo "All done"

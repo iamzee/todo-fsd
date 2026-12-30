@@ -8,5 +8,4 @@ jobs:
     steps:
       - run: echo "Hello world"
       - run: date
-      - run: ls
       - run: echo "All done"
